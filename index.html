@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryan Saputra — GIS / GPS Specialist</title>
+  <meta name="description" content="Portofolio Ryan Saputra — GIS / GPS Specialist & Spatial Data Analyst dengan 15+ tahun pengalaman di perkebunan kelapa sawit." />
+  <meta property="og:title" content="Ryan Saputra — GIS / GPS Specialist" />
+  <meta property="og:description" content="WebGIS, ArcGIS Enterprise, dashboard, dan digitalisasi perkebunan kelapa sawit." />
+  <meta property="og:image" content="assets/img/01-dashboard-areal-statement.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">RS<span>.gis</span></a>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+      <nav class="nav-links">
+        <a href="#about">Tentang</a>
+        <a href="#projects">Portofolio</a>
+        <a href="#experience">Pengalaman</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#certs">Sertifikasi</a>
+        <a href="#contact" class="btn btn-sm">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow mono" id="hero-coords">// 6.5971° S, 106.8060° E</p>
+          <h1 id="hero-name"></h1>
+          <h2 id="hero-title"></h2>
+          <p class="lead" id="hero-tagline"></p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn">Lihat Portofolio</a>
+            <a href="#contact" class="btn btn-ghost">Hubungi Saya</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img id="hero-photo" alt="Foto Ryan Saputra" />
+        </div>
+      </div>
+      <div class="container stats" id="stats"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h3 class="section-title"><span class="mono">01.</span> Tentang Saya</h3>
+        <p id="summary" class="about-text"></p>
+        <div id="education" class="edu"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h3 class="section-title"><span class="mono">02.</span> Portofolio</h3>
+        <div class="projects" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container narrow">
+        <h3 class="section-title"><span class="mono">03.</span> Pengalaman Kerja</h3>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h3 class="section-title"><span class="mono">04.</span> Keahlian</h3>
+        <div class="skills" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certs" class="section">
+      <div class="container narrow">
+        <h3 class="section-title"><span class="mono">05.</span> Sertifikasi & Pelatihan</h3>
+        <ul class="certs" id="certs-list"></ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section alt contact">
+      <div class="container narrow center">
+        <h3 class="section-title center"><span class="mono">06.</span> Kontak</h3>
+        <p class="lead">Terbuka untuk diskusi proyek GIS, WebGIS, digitalisasi perkebunan, dan kolaborasi.</p>
+        <div class="contact-links" id="contact-links"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Ryan Saputra · Dibuat dengan HTML, CSS & JavaScript · Hosted on GitHub Pages</div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Tutup">×</button>
+    <img id="lb-img" alt="" />
+    <p id="lb-cap"></p>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
